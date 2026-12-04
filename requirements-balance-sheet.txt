@@ -1,0 +1,9 @@
+-r requirements.txt
+pymupdf
+Pillow
+opencv-python-headless
+transformers
+torch
+torchvision
+pytesseract
+openpyxl

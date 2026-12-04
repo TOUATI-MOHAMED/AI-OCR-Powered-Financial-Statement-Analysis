@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "FinSight-AI: Financial Document Intelligence and Explainable Credit Scoring"
+type: software
+authors:
+  - family-names: Touati
+    given-names: Mohamed
+version: 0.1.0
+date-released: 2026-12-04
+repository-code: "https://github.com/TOUATI-MOHAMED/AI-OCR-Powered-Financial-Statement-Analysis"

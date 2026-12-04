@@ -1,0 +1,11 @@
+{
+  "total_assets": 1200000,
+  "total_liabilities": 550000,
+  "total_equity": 650000,
+  "liabilities_plus_equity": 1200000,
+  "difference": 0,
+  "relative_difference": 0.0,
+  "tolerance": 0.01,
+  "equation_passed": true,
+  "note": "Synthetic demonstration only; not extracted from a real company PDF."
+}

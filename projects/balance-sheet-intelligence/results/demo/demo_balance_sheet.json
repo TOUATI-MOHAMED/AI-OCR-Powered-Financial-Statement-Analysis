@@ -1,0 +1,10 @@
+[
+  {"line_item":"Cash and cash equivalents","amount":125000,"currency":"USD (illustrative)","period":"2025-12-31"},
+  {"line_item":"Accounts receivable","amount":215000,"currency":"USD (illustrative)","period":"2025-12-31"},
+  {"line_item":"Inventory","amount":360000,"currency":"USD (illustrative)","period":"2025-12-31"},
+  {"line_item":"Property plant and equipment","amount":500000,"currency":"USD (illustrative)","period":"2025-12-31"},
+  {"line_item":"Total Assets","amount":1200000,"currency":"USD (illustrative)","period":"2025-12-31"},
+  {"line_item":"Total Liabilities","amount":550000,"currency":"USD (illustrative)","period":"2025-12-31"},
+  {"line_item":"Shareholders equity","amount":650000,"currency":"USD (illustrative)","period":"2025-12-31"},
+  {"line_item":"Total Liabilities and Equity","amount":1200000,"currency":"USD (illustrative)","period":"2025-12-31"}
+]
